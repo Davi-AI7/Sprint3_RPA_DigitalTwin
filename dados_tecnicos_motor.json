@@ -1,0 +1,13 @@
+{
+    "tag_motor": "WEG-W22-220V",
+    "fabricante": "WEG",
+    "modelo": "W22",
+    "limites_operacionais": {
+        "limite_temp_tolerancia_c": 155,
+        "rotacao_nominal_rpm": 3580
+    },
+    "curva_eficiencia_nominal_pct": 92.5,
+    "documentacao": {
+        "troubleshooting_url": "[https://www.weg.net/catalog/weg/BR/pt/Motores-El%C3%A9tricos/Trif%C3%A1sico---Baixa-Tens%C3%A3o/Uso-Geral/W22/c/BR_MT_3PHASE_LV_W22](https://www.weg.net/catalog/weg/BR/pt/Motores-El%C3%A9tricos/Trif%C3%A1sico---Baixa-Tens%C3%A3o/Uso-Geral/W22/c/BR_MT_3PHASE_LV_W22)"
+    }
+}
